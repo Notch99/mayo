@@ -1,0 +1,19 @@
+# Dependency and build directories
+node_modules/
+.firebase/
+.temp/
+*.log
+firebase-debug*.log
+*.zip
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and sensitive keys
+.env
+.env.*
+!.env.example
+credentials*.json
+service-account*.json

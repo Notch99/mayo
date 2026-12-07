@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAYO | Admin Login</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23111111' rx='20'/><text x='50' y='72' font-family='Arial, sans-serif' font-size='65' font-weight='bold' fill='%23ffffff' text-anchor='middle'>M</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=44">
+</head>
+<body>
+    <div class="admin-container">
+        <div class="login-box fade-in-up">
+            <h2 class="brand-logo">MAYO</h2>
+            <p style="margin-bottom: 2rem; opacity: 0.6; font-size: 0.9rem;">Admin Portal</p>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="admin@example.com">
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="Enter admin password">
+                    <div id="errorMessage" class="error-message">Authentication failed. Please check credentials.</div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
+            </form>
+            <div style="margin-top: 2rem;">
+                <a href="index.html" style="font-size: 0.85rem; opacity: 0.6; text-decoration: underline;">&larr; Back to Site</a>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/admin.js?v=24"></script>
+</body>
+</html>
